@@ -16,12 +16,12 @@ spec:
     spec:
       containers:
         - name: insurance-service
-          image: arsr319/finovra-insurance-service:2.0.0
+          image: arsr319/finovra-insurance-service:1.0.0
           ports:
-            - containerPort: 8000
+            - containerPort: 8001
           env:
             - name: PORT
-              value: "8000"
+              value: "8001"
             - name: VERSION
               value: "1.0.0"
             - name: FAIL_MODE
@@ -31,17 +31,17 @@ spec:
           livenessProbe:
             httpGet:
               path: /healthz
-              port: 8000
+              port: 8001
             initialDelaySeconds: 3
           readinessProbe:
             httpGet:
               path: /healthz
-              port: 8000
+              port: 8001
             initialDelaySeconds: 3
           resources:
             requests:
               cpu: 50m
               memory: 64Mi
             limits:
-              cpu: 100m
-              memory: 128Mi
+              cpu: 200m
+              memory: 100Mi
