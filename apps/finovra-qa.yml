@@ -18,5 +18,8 @@ spec:
     server: https://kubernetes.default.svc   # "This same cluster" — ArgoCD's own cluster
     namespace: finovra-qa        # Namespace to deploy into
   syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
     syncOptions:
       - CreateNamespace=true # Let ArgoCD create the namespace if it doesn't exist
