@@ -6,6 +6,7 @@ metadata:
     app: investments-service
 spec:
   replicas: {{ (index .Values "investments-service").replicas }}
+  revisionHistoryLimit: {{ .Values.spec.revisionHistoryLimit }}
   selector:
     matchLabels:
       app: investments-service

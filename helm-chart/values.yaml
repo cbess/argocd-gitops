@@ -4,6 +4,9 @@ image:
   repository: arsr319
   tag: "1.0.0"
 
+spec:
+  revisionHistoryLimit: 1
+
 dashboard:
   replicas: 2
   image:

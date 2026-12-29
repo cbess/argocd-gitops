@@ -53,6 +53,7 @@ metadata:
   labels:
     app: accounts-service
 spec:
+  revisionHistoryLimit: {{ .Values.spec.revisionHistoryLimit }}
   selector:
     app: accounts-service
   ports:

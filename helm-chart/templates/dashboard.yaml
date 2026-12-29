@@ -51,6 +51,7 @@ metadata:
   labels:
     app: dashboard
 spec:
+  revisionHistoryLimit: 1
   selector:
     app: dashboard
   ports:
