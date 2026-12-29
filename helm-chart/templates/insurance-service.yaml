@@ -6,6 +6,7 @@ metadata:
     app: insurance-service
 spec:
   replicas: {{ (index .Values "insurance-service").replicas }}
+  revisionHistoryLimit: 1
   selector:
     matchLabels:
       app: insurance-service
