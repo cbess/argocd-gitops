@@ -17,6 +17,7 @@ spec:
   destination:
     server: https://kubernetes.default.svc   # "This same cluster" — ArgoCD's own cluster
     namespace: finovra-prod        # Namespace to deploy into
+    cluster: finovra-prod-cluster
   syncPolicy:
     syncOptions:
       - CreateNamespace=true # Let ArgoCD create the namespace if it doesn't exist
