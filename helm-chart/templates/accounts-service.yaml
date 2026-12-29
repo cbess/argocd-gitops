@@ -6,6 +6,7 @@ metadata:
     app: accounts-service
 spec:
   replicas: {{ (index .Values "accounts-service").replicas }}
+  revisionHistoryLimit: {{ .Values.spec.revisionHistoryLimit }}
   selector:
     matchLabels:
       app: accounts-service
@@ -53,7 +54,6 @@ metadata:
   labels:
     app: accounts-service
 spec:
-  revisionHistoryLimit: {{ .Values.spec.revisionHistoryLimit }}
   selector:
     app: accounts-service
   ports:

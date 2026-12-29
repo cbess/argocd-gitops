@@ -6,6 +6,7 @@ metadata:
     app: dashboard
 spec:
   replicas: {{ .Values.dashboard.replicas }}
+  revisionHistoryLimit: 2
   selector:
     matchLabels:
       app: dashboard
@@ -51,7 +52,6 @@ metadata:
   labels:
     app: dashboard
 spec:
-  revisionHistoryLimit: 1
   selector:
     app: dashboard
   ports:
